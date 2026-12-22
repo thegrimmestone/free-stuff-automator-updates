@@ -1,6 +1,6 @@
 {
-  "version": "0.1.6",
-  "bundle_url": "https://thegrimmestone.github.io/free-stuff-automator-updates/bundles/0.1.6.zip",
-  "sha256": "055f66242e944d8c51c629fc8c525d7ee5eaf965ff80515c67da3d9a525e4d5c",
-  "notes": "Autopilot hang fix: turning daily autopilot on/off can no longer hang or kill the page if Termux:API is missing or stuck \u2014 it answers in a few seconds with a plain card and the install steps."
+  "version": "0.1.7",
+  "bundle_url": "https://thegrimmestone.github.io/free-stuff-automator-updates/bundles/0.1.7.zip",
+  "sha256": "056e205dd86c16805a1d7cc8004e25f3a96276bd95a0bf80b4637b10d7f2f7c3",
+  "notes": "Epic claim fix: offers now sent in top-level lineOffers as Epic requires (v0.1.5 nested them and Epic refused with invalid fields [lineOffers])."
 }
