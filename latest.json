@@ -1,6 +1,6 @@
 {
-  "version": "0.1.7",
-  "bundle_url": "https://thegrimmestone.github.io/free-stuff-automator-updates/bundles/0.1.7.zip",
-  "sha256": "056e205dd86c16805a1d7cc8004e25f3a96276bd95a0bf80b4637b10d7f2f7c3",
-  "notes": "Epic claim fix: offers now sent in top-level lineOffers as Epic requires (v0.1.5 nested them and Epic refused with invalid fields [lineOffers])."
+  "version": "0.1.8",
+  "bundle_url": "https://thegrimmestone.github.io/free-stuff-automator-updates/bundles/0.1.8.zip",
+  "sha256": "dcccefe9306279668e60e817139112d9c26b53b00f492b867de5ca91c223ea13",
+  "notes": "Autopilot now runs once a day at a random time between 11:30am and noon (fresh random minute/second daily), catching up once later that day if the Chromebook slept through the window. If autopilot was already on, tap it OFF then ON once after updating."
 }
