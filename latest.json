@@ -1,6 +1,6 @@
 {
-  "version": "0.1.5",
-  "bundle_url": "https://thegrimmestone.github.io/free-stuff-automator-updates/bundles/0.1.5.zip",
-  "sha256": "69781e719adffc68cdde6fd5e357d6338f0369ace3ba7b667af9d7bf8ba8a996",
-  "notes": "Store toggles (Epic/Steam on/off in Settings) and a pop-out sidebar with tabs: Status, Settings, Updates, Setup, Log."
+  "version": "0.1.6",
+  "bundle_url": "https://thegrimmestone.github.io/free-stuff-automator-updates/bundles/0.1.6.zip",
+  "sha256": "055f66242e944d8c51c629fc8c525d7ee5eaf965ff80515c67da3d9a525e4d5c",
+  "notes": "Autopilot hang fix: turning daily autopilot on/off can no longer hang or kill the page if Termux:API is missing or stuck \u2014 it answers in a few seconds with a plain card and the install steps."
 }
