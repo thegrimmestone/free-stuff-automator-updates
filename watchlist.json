@@ -1,8 +1,1 @@
-{
-  "updated": "2026-12-22",
-  "note": "Free-to-play Steam games about to go paid. Adding the free license before the switch keeps them forever. Betty maintains this list; the automator re-verifies each game still shows Free before adding, and never buys. subid = the Free-on-Demand package (SteamDB). Remove entries after goes_paid_date.",
-  "games": [
-    {"appid": 1282110, "name": "Escape Initiative", "subid": 541656, "goes_paid_date": "2026-12-24", "price_after": "$7.99"},
-    {"appid": 1221830, "name": "Farmer Pug Dash", "subid": 613824, "goes_paid_date": "2026-12-24", "price_after": "$2.99"}
-  ]
-}
+{"games":[{"appid":4901850,"goes_paid_date":"2027-01-12","name":"I Missed the Apocalypse","price_after":"€4.99"},{"appid":4227010,"goes_paid_date":"2027-02-15","name":"Cave Of Treats","price_after":"delisted"}],"note":"Free-to-play Steam games about to go paid or be delisted. Adding the free license before the switch keeps them forever. Betty maintains this list; the automator re-verifies each game still shows Free before adding, and never buys. subid = the Free-on-Demand package (SteamDB) when known; when absent the automator resolves packages via appdetails. Remove entries after goes_paid_date.","updated":"2026-12-24"}
