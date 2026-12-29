@@ -1,16 +1,10 @@
 {
   "games": [
     {
-      "appid": 2640720,
-      "goes_paid_date": "2026-12-19",
-      "name": "HideNProp",
-      "price_after": "$0.99 (still free 2026-12-27)"
-    },
-    {
       "appid": 3751810,
-      "goes_paid_date": "2026-12-29",
+      "goes_paid_date": "2027-01-08",
       "name": "CyberArena",
-      "price_after": "$1.99 (tentative)"
+      "price_after": "$1.99 (tentative; Dec 29 news: free another 7-10 days, exact date TBA)"
     },
     {
       "appid": 4901850,
@@ -29,8 +23,14 @@
       "goes_paid_date": "",
       "name": "Auto Chess Souls",
       "price_after": "paid when complete, date not set"
+    },
+    {
+      "appid": 5192950,
+      "goes_paid_date": "2027-01-01",
+      "name": "Crinimal Land",
+      "price_after": "$2-5 (dev: paid after Dec 31, 2026; claimants keep it)"
     }
   ],
   "note": "Free-to-play Steam games about to go paid or be delisted. Adding the free license before the switch keeps them forever. Betty maintains this list; the automator re-verifies each game still shows Free before adding, and never buys. subid = the Free-on-Demand package (SteamDB) when known; when absent the automator resolves packages via appdetails. Remove entries after goes_paid_date.",
-  "updated": "2026-12-27"
+  "updated": "2026-12-29"
 }
