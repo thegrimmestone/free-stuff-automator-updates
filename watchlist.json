@@ -29,8 +29,14 @@
       "goes_paid_date": "2027-01-01",
       "name": "Crinimal Land",
       "price_after": "$2-5 (dev: paid after Dec 31, 2026; claimants keep it)"
+    },
+    {
+      "appid": 4777880,
+      "goes_paid_date": "2027-01-15",
+      "name": "Deep Drift: Signal Below",
+      "price_after": "$2.99 (dev: paid from Jan 15, 2027; free licenses kept)"
     }
   ],
   "note": "Free-to-play Steam games about to go paid or be delisted. Adding the free license before the switch keeps them forever. Betty maintains this list; the automator re-verifies each game still shows Free before adding, and never buys. subid = the Free-on-Demand package (SteamDB) when known; when absent the automator resolves packages via appdetails. Remove entries after goes_paid_date.",
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }
